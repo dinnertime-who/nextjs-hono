@@ -1,6 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Docker 최적화를 위한 standalone 출력 모드
+  output: "standalone",
+
   // 이미지 최적화 설정
   images: {
     formats: ["image/avif", "image/webp"],
