@@ -8,8 +8,8 @@ import { notoSansKr } from "@/config/font";
 import { TanstackQueryProvider } from "@/lib/tanstack-query/provider";
 
 export const metadata: Metadata = {
-  title: "뚜비 포인트 시스템",
-  description: "뚜비 포인트 시스템",
+  title: "Next.js + Hono",
+  description: "Next.js + Hono 풀스택 프로젝트",
 };
 
 export default function RootLayout({
